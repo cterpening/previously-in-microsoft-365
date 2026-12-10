@@ -1,0 +1,44 @@
+{
+  "show": "Previously in Microsoft 365",
+  "title": "Ask Planner what’s due",
+  "period": "December 1, 2026",
+  "published": "2026-12-10",
+  "summary": "The December 1 Copilot release notes list built-in Planner Agent chat in basic plans on Windows and the web.",
+  "highlights": [
+    "The December 1 Copilot release notes list built-in Planner Agent chat in basic plans on Windows and the web.",
+    "Practical checks and links to Microsoft’s original notes"
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft 365. The next time someone asks what’s due this week, you might be able to ask the plan. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "What changed",
+      "Microsoft’s December 1 Copilot release notes list built-in Agent chat in basic Planner plans on Windows and the web. You can ask ordinary questions about your tasks, find relevant work, and manage tasks without leaving the chat. These notes cover a release window ending December 1, not a same-day switch for everyone. Microsoft’s release process can reach some users in a tenant before others, and the group-based basic-plan capability is for users with a Microsoft 365 Copilot license."
+    ],
+    [
+      "What to check",
+      "If you support Planner, pick one licensed user and one real group-backed basic plan. First ask which tasks are due this week. Compare the answer with the board. Then try a harmless update on a test task and make sure the change appears in the plan. If a teammate doesn’t have the chat yet, check the license and rollout before telling them to upgrade the plan. The basic plan isn’t the same thing as a Copilot entitlement."
+    ],
+    [
+      "One More Byte",
+      "One More Byte. On December 1, 1941, Federico Faggin was born. He went on to help create the Intel 4004 microprocessor. I asked Planner to move my deadlines. It scheduled a meeting with reality. Thanks for listening."
+    ]
+  ],
+  "say": {
+    "Microsoft 365": "Microsoft three sixty five",
+    "Federico Faggin": "Feh-deh-REE-co Fah-jeen",
+    "Intel 4004": "Intel forty oh four"
+  },
+  "sources": [
+    [
+      "Microsoft Learn: December 1 Copilot release notes",
+      "https://learn.microsoft.com/en-us/copilot/improve/release-notes?tabs=all#december-01-2026"
+    ],
+    [
+      "Computer History Museum: December 1",
+      "https://www.computerhistory.org/tdih/december/1/"
+    ]
+  ]
+}

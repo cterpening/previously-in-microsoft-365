@@ -1,0 +1,43 @@
+{
+  "show": "Previously in Microsoft 365",
+  "title": "When someone else schedules the Teams meeting",
+  "period": "December 4, 2026",
+  "published": "2026-12-10",
+  "summary": "Microsoft’s December 4 Teams roundup covers channel-meeting delegates and adding Copilot steps to Teams Workflows.",
+  "highlights": [
+    "Microsoft’s December 4 Teams roundup covers channel-meeting delegates and adding Copilot steps to Teams Workflows.",
+    "Practical checks and links to Microsoft’s original notes"
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft 365. If somebody else books your meetings, check where the conversation lands before you rely on the new Teams option. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "What changed",
+      "Microsoft’s December 4 Teams roundup describes a way for assistants and other delegates to schedule a channel meeting on someone else’s behalf and keep the meeting attached to the right channel. It also describes adding Microsoft 365 Copilot steps in Teams Workflows. That’s useful for a draft recap, but I’d put a person between a draft and anything that goes to a broad audience. This is a quarterly roundup, not a claim that everything went live on December 4 or is available to every tenant."
+    ],
+    [
+      "What to check",
+      "Try a real handoff with a delegate and an organizer in a test channel. Let the delegate book the meeting and make one schedule change. Check what both people can see, and where the invitation and channel conversation actually surface. For a workflow, run a dry test with fake content and leave a human in charge of sending the final message. That will teach you more than a screenshot from a tenant with different policies."
+    ],
+    [
+      "One More Byte",
+      "One More Byte. On December 4, 1985, a Cray X-MP went into operation at the San Diego Supercomputer Center. Crays like it helped produce movie graphics. A supercomputer can do two things at once. I still can’t watch the chat and find the mute button. Thanks for listening."
+    ]
+  ],
+  "say": {
+    "Microsoft 365": "Microsoft three sixty five",
+    "X-MP": "X M P"
+  },
+  "sources": [
+    [
+      "Microsoft Teams Blog: October to December Teams roundup",
+      "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650"
+    ],
+    [
+      "Computer History Museum: December 4",
+      "https://www.computerhistory.org/tdih/december/4/"
+    ]
+  ]
+}

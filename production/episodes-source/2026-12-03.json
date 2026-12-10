@@ -1,0 +1,43 @@
+{
+  "show": "Previously in Microsoft 365",
+  "title": "A live dashboard inside a SharePoint list",
+  "period": "December 3, 2026",
+  "published": "2026-12-10",
+  "summary": "Microsoft’s December 3 SharePoint roundup describes building live list views with Copilot for licensed commercial creators.",
+  "highlights": [
+    "Microsoft’s December 3 SharePoint roundup describes building live list views with Copilot for licensed commercial creators.",
+    "Practical checks and links to Microsoft’s original notes"
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft 365. A SharePoint report can be a view of the real list, not another file someone has to refresh. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "What changed",
+      "Microsoft’s December 3 SharePoint roundup covers new Copilot features for licensed users in worldwide commercial environments. The one I’d try first is a live dashboard view. Someone with a Microsoft 365 Copilot license can build it from a list or library, then save it as a view. The view stays connected to the list, so the figures can change when items do. Microsoft says someone who already has access to the list can use the view without needing a Copilot license just to open it. That’s the commercial scope of the announcement, not a government availability claim."
+    ],
+    [
+      "What to check",
+      "Start with something easy to verify, like a team’s open tasks. Build a view that counts what’s overdue. Change one due date in the list, then check the count again. Finally, open the view as a regular reader, not the owner who built it. If either the count or access behaves differently than expected, sort that out before you retire the spreadsheet."
+    ],
+    [
+      "One More Byte",
+      "One More Byte. John Backus was born on December 3, 1924. He led the team that developed Fortran, one of the earliest widely successful high-level languages. My dashboard says I have zero overdue tasks. It turns out I had the wrong filter on. Thanks for listening."
+    ]
+  ],
+  "say": {
+    "Microsoft 365": "Microsoft three sixty five",
+    "Backus": "BACK-us"
+  },
+  "sources": [
+    [
+      "Microsoft SharePoint Blog: December Copilot roundup",
+      "https://techcommunity.microsoft.com/blog/spblog/whats-new-in-copilot-in-sharepoint-december-2026/4535424"
+    ],
+    [
+      "Computer History Museum: December 3",
+      "https://www.computerhistory.org/tdih/december/3/"
+    ]
+  ]
+}

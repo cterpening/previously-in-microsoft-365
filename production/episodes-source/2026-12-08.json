@@ -1,0 +1,44 @@
+{
+  "show": "Previously in Microsoft 365",
+  "title": "Two dates for Microsoft 365 data residency",
+  "period": "December 8, 2026",
+  "published": "2026-12-10",
+  "summary": "Eligible tenants can start reviewing a data-at-rest setting on December 16; selections take effect March 9, 2027.",
+  "highlights": [
+    "Eligible tenants can start reviewing a data-at-rest setting on December 16; selections take effect March 9, 2027.",
+    "Practical checks and links to Microsoft’s original notes"
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft 365. Put two dates on the calendar. Microsoft’s data residency setting and its effect don’t arrive together. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "What changed",
+      "In its December 8 partner notice, Microsoft said that eligible Microsoft 365 tenants can start choosing between in-country storage and the applicable broader region for certain customer data at rest. That starts December 16. Microsoft says selections take effect March 9, 2027, and no data moves before then. This applies to eligible commercial and education tenants in India, Japan, Canada, and the United Kingdom. In France, Germany, Norway, Sweden, and Switzerland, it only applies to eligible education tenants. For tenants with education licenses, the setting records a preference rather than a new contractual commitment."
+    ],
+    [
+      "What to check",
+      "For an eligible organization, open the Data location card under Organization profile in the Microsoft 365 admin center once the option starts rolling out. Compare the existing setting with your organization’s expectations before considering a change. Microsoft says most tenants don’t need to do anything. If the card says it doesn’t apply to your tenant, don’t read the headline as a promise that your data will move."
+    ],
+    [
+      "One More Byte",
+      "One More Byte. On December 8, 1947, the Eckert-Mauchly Computer Corporation was incorporated. Its work led to the UNIVAC. I asked my files if they wanted to move. They said they were already in a folder. Thanks for listening."
+    ]
+  ],
+  "say": {
+    "Microsoft 365": "Microsoft three sixty five",
+    "Mauchly": "MOCK-lee",
+    "UNIVAC": "YOU-nih-vack"
+  },
+  "sources": [
+    [
+      "Microsoft Partner Center: December 8 Microsoft 365 data residency update",
+      "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update"
+    ],
+    [
+      "Computer History Museum: December 8",
+      "https://www.computerhistory.org/tdih/december/8/"
+    ]
+  ]
+}
