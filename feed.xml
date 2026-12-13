@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Microsoft 365</title>
+    <link>https://cterpening.github.io/previously-in-microsoft-365/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-microsoft-365/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. Updates to Teams, Microsoft 365 Copilot, and changes Microsoft 365 admins need to know. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Microsoft 365</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Microsoft 365</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-microsoft-365/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Teams puts two workflow changes on the roadmap</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: Teams puts two workflow changes on the roadmap. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:07:44 +0000</pubDate>
+      <itunes:duration>00:01:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-11.mp3" length="997935" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Two dates for Microsoft 365 data residency</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Eligible tenants can start reviewing a data-at-rest setting on December 16; selections take effect March 9, 2027. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-08/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:58 +0000</pubDate>
+      <itunes:duration>00:01:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-08.mp3" length="1290372" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>When someone else schedules the Teams meeting</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Microsoft’s December 4 Teams roundup covers channel-meeting delegates and adding Copilot steps to Teams Workflows. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-04/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:58 +0000</pubDate>
+      <itunes:duration>00:01:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-04.mp3" length="1246489" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>A live dashboard inside a SharePoint list</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Microsoft’s December 3 SharePoint roundup describes building live list views with Copilot for licensed commercial creators. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-03/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:58 +0000</pubDate>
+      <itunes:duration>00:01:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-03.mp3" length="1225483" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ask Planner what’s due</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: The December 1 Copilot release notes list built-in Planner Agent chat in basic plans on Windows and the web. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-01/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:58 +0000</pubDate>
+      <itunes:duration>00:01:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-01.mp3" length="1151801" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
