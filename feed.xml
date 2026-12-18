@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Microsoft Graph connector agent improves on-premises crawl reliability</title>
+  <link>https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/</link>
+  <description>&lt;p&gt;The December 17 Microsoft Graph connector agent update retries temporary ingestion errors and improves Confluence on-premises authentication, permissions processing, and identity crawls.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Graph connector agent release history - &lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connector-agent-releases#version-4080-december-17-2026"&gt;https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connector-agent-releases#version-4080-december-17-2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Install the Graph connector agent - &lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/install-graph-connector-agent"&gt;https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/install-graph-connector-agent&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-17/</guid>
+  <pubDate>Fri, 18 Dec 2026 09:43:55 +0000</pubDate>
+  <itunes:duration>00:01:18</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-17.mp3" length="941430" type="audio/mpeg" />
+</item>
+    <item>
   <title>Microsoft 365 retires its Windows companion apps</title>
   <link>https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-16/</link>
   <description>&lt;p&gt;The People, Files and Calendar companion apps retire December 16. Check whether your support materials still point people to their taskbar shortcuts.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-16/"&gt;https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-16/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Microsoft 365 companion apps retirement - &lt;a href="https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement"&gt;https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
