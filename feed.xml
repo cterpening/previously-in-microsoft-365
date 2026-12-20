@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+<title>Microsoft updates the fix for recurring Office sign-ins</title>
+<link>https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-19/</link>
+<description>&lt;p&gt;Microsoft’s December 19 Office build updates the fix for repeated sign-in prompts on Windows. Check your installed build before troubleshooting Copilot or OneNote separately.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href=&quot;https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-19/&quot;&gt;https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-19/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Monthly Enterprise Channel release notes - &lt;a href=&quot;https://learn.microsoft.com/en-us/officeupdates/monthly-enterprise-channel&quot;&gt;https://learn.microsoft.com/en-us/officeupdates/monthly-enterprise-channel&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Support: Repeated Office sign-in prompts - &lt;a href=&quot;https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted&quot;&gt;https://support.microsoft.com/en-us/support/known-issues/users-may-be-prompted-to-sign-in-each-time-microsoft-office-apps-are-restarted&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Previously in Microsoft Security - &lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/&quot;&gt;https://microsoft-security.previouslyinpodcasts.com/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+<guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-365/episodes/2026-12-19/</guid>
+<pubDate>Sun, 20 Dec 2026 08:04:35 +0000</pubDate>
+<itunes:duration>00:01:32</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<enclosure url="https://cterpening.github.io/previously-in-microsoft-365/previously-in-microsoft-365-2026-12-19.mp3" length="1103727" type="audio/mpeg" />
+</item>
+    <item>
   <title>Microsoft Graph connector agent improves on-premises crawl reliability</title>
   <link>https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/</link>
   <description>&lt;p&gt;The December 17 Microsoft Graph connector agent update retries temporary ingestion errors and improves Confluence on-premises authentication, permissions processing, and identity crawls.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://microsoft-365.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Graph connector agent release history - &lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connector-agent-releases#version-4080-december-17-2026"&gt;https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/connector-agent-releases#version-4080-december-17-2026&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Install the Graph connector agent - &lt;a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/install-graph-connector-agent"&gt;https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/install-graph-connector-agent&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
